@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #83a4d4, #b6fbff);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-header {
+  width: 100%;
+  background-color: #34495e;
+  padding: 1rem 0;
+  text-align: center;
+  color: white;
+  font-size: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  margin-top: 6rem;
+  width: 90%;
+  max-width: 400px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.button-container button {
+  flex: 1;
+  padding: 0.7rem;
+  margin: 0 0.5rem;
+  border: none;
+  background-color: #2c3e50;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+/* signup.css mein add karein */
+.main-header img {
+  height: 180px;  /* adjust as needed */
+}
+
+
+.button-container button:hover {
+  background-color: #1abc9c;
+}
+
+.form-wrapper {
+  text-align: center;
+}
+
+.form-container {
+  display: none;
+}
+
+.form-container h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.form-container form input {
+  display: block;
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.6rem 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.form-container form button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.form-container form button:hover {
+  background-color: #2980b9;
+}
+
+#signupForm {
+  display: block;
+}
