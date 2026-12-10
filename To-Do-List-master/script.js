@@ -274,7 +274,7 @@ const renderTasks = () => {
             div.prepend(label);
             tasksContainer.appendChild(div);
 
-            const deleteBtn = div.querySelector(".delete");
+    const deleteBtn = div.querySelector(".delete");
             deleteBtn.addEventListener("click", () => {
                 const index = tasks.findIndex((t) => t.id === task.id);
                 tasks.splice(index, 1);
@@ -282,10 +282,10 @@ const renderTasks = () => {
                 renderTasks();
             });
         });
-
-        renderCategories();
-        updateTotals();
     }
+
+    renderCategories();
+    updateTotals();
 };
 
 const toggleAddTaskForm = () => {
@@ -345,6 +345,7 @@ cancelBtn.addEventListener("click", toggleAddTaskForm);
 
 // Render initial state
 getLocal();
+renderCategories();
 renderTasks();
 categories.forEach((category) => {
     const option = document.createElement("option");
